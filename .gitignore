@@ -1,0 +1,8 @@
+venv/
+data/
+__pycache__/
+*.h5
+*.pth
+*.pkl
+.ipynb_checkpoints/
+outputs/
